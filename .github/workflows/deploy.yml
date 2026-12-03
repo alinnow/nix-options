@@ -44,24 +44,24 @@ jobs:
     uses: ./.github/workflows/build-options.yml
     with:
       repository: LnL7/nix-darwin
-      ref: refs/heads/nix-darwin-26.05
+      ref: refs/heads/nix-darwin-26.11
       path: nix-darwin-stable
       doc-dir: darwin
       file: release.nix
       attribute: docs.optionsJSON
       runs-on: macos-15
-      nixpkgs-branch: nixpkgs-26.05-darwin
+      nixpkgs-branch: nixpkgs-26.11-darwin
   build-home-manager-stable-options:
     uses: ./.github/workflows/build-options.yml
     with:
       repository: nix-community/home-manager
-      ref: refs/heads/release-26.05
+      ref: refs/heads/release-26.11
       path: home-manager-stable
       doc-dir: home-manager
       file: default.nix
       attribute: docs.json
       runs-on: ubuntu-latest
-      nixpkgs-branch: nixos-26.05
+      nixpkgs-branch: nixos-26.11
 
   assemble:
     runs-on: ubuntu-latest
