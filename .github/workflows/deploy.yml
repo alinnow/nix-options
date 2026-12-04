@@ -43,7 +43,7 @@ jobs:
   build-darwin-stable-options:
     uses: ./.github/workflows/build-options.yml
     with:
-      repository: LnL7/nix-darwin
+      repository: nix-darwin/nix-darwin
       ref: refs/heads/nix-darwin-26.11
       path: nix-darwin-stable
       doc-dir: darwin
