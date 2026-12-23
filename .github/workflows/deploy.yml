@@ -24,7 +24,6 @@ jobs:
       doc-dir: darwin
       file: release.nix
       attribute: docs.optionsJSON
-      runs-on: macos-15
       nixpkgs-branch: nixpkgs-unstable
   build-home-manager-unstable-options:
     uses: ./.github/workflows/build-options.yml
@@ -35,7 +34,6 @@ jobs:
       doc-dir: home-manager
       file: default.nix
       attribute: docs.json
-      runs-on: ubuntu-latest
       nixpkgs-branch: nixpkgs-unstable
   build-nur-packages:
     uses: ./.github/workflows/build-nur-packages.yml
@@ -49,7 +47,6 @@ jobs:
       doc-dir: darwin
       file: release.nix
       attribute: docs.optionsJSON
-      runs-on: macos-15
       nixpkgs-branch: nixpkgs-26.11
   build-home-manager-stable-options:
     uses: ./.github/workflows/build-options.yml
@@ -60,7 +57,6 @@ jobs:
       doc-dir: home-manager
       file: default.nix
       attribute: docs.json
-      runs-on: ubuntu-latest
       nixpkgs-branch: nixos-26.11
 
   assemble:
